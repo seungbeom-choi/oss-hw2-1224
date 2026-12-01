@@ -1,3 +1,4 @@
 project: oss-hw2-1224
 owner: choiseungbeom
-status: main-choiseungbeom
+status: merged-1224 by choiseungbeom
+
