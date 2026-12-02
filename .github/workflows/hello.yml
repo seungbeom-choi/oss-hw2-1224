@@ -14,4 +14,4 @@ jobs:
  run: echo "event=${{ github.event_name }} / commit=$GITHUB_SHA"
  - uses: actions/checkout@v7
  - name: 파일 목록
- run: ls -l
+ run: ls -
