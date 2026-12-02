@@ -1,7 +1,11 @@
 name: Test and Deploy Pages
 on:
   push:
+<<<<<<< HEAD
     branches: [ bug/lucky ]
+=======
+    branches: [ main ]
+>>>>>>> bug/lucky
   workflow_dispatch:
 permissions:
   contents: read
